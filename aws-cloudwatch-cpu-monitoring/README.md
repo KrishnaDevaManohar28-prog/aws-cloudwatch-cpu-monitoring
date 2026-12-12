@@ -156,16 +156,23 @@ Check the AWS Billing console for charges. Detailed Monitoring and other resourc
 
 ## Screenshots
 
-Add your own screenshots to the `screenshots/` folder. Suggested filenames:
+## 📸 Project Screenshots
 
-1. `01-ec2-instance.png` — EC2 instance running and status checks passed.
-2. `02-sns-topic.png` — SNS topic details.
-3. `03-email-confirmation.png` — SNS subscription confirmed (hide your email address).
-4. `04-cloudwatch-alarm.png` — Alarm configuration or alarm details.
-5. `05-stress-ng-test.png` — Terminal showing the stress test and CPU activity.
-6. `06-alarm-triggered.png` — CloudWatch alarm in `In alarm` state.
-7. `07-email-alert.png` — SNS alarm email (hide personal information).
-8. `08-alarm-recovered.png` — Alarm returned to `OK`.
+### 1. EC2 Instance
+
+![EC2 Instance](screenshots/01-ec2-instance.png)
+
+### 2. SNS Topic Creation
+
+![SNS Topic](screenshots/02-sns-topic.png)
+
+### 3. CloudWatch Alarm Message
+
+![CloudWatch Alarm](screenshots/03-alarm-message.png)
+
+### 4. SNS Subscription Confirmation
+
+![SNS Subscription](screenshots/04-subscription-message.png)
 
 Only include screenshots that you actually captured. Do not upload private keys, AWS access keys, account IDs if you prefer to keep them private, personal email addresses, or other credentials.
 
