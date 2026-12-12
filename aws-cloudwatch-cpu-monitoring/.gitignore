@@ -1,0 +1,19 @@
+# AWS credentials and private keys
+*.pem
+*.key
+.aws/
+credentials
+config
+
+# Environment secrets
+.env
+.env.*
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
